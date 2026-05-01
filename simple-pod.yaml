@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: simple-devops-pod
+  labels:
+    app: practice-pod
+spec:
+  containers:
+  - name: web-container
+    image: arunbalaji6768/devops-app:latest
+    ports:
+    - containerPort: 3000
